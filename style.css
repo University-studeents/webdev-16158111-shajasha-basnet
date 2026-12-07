@@ -60,7 +60,18 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-weight: 600; font-size: .96rem; color: #fff;
   transition: transform .3s var(--ease), box-shadow .3s var(--ease), background-color .3s;
 }
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: none; }
+.btn--sm { padding: 10px 20px; font-size: .88rem; }
+.btn--block { width: 100%; }
+.btn--coral { background: var(--coral); box-shadow: 0 6px 16px rgba(179, 74, 66, .3); }
+.btn--coral:hover { background: var(--coral-dark); box-shadow: 0 10px 22px rgba(179, 74, 66, .38); }
 
+.btn--teal { background: var(--teal-800); box-shadow: 0 6px 16px rgba(37, 77, 73, .28); }
+.btn--teal:hover { background: var(--teal-900); box-shadow: 0 10px 22px rgba(37, 77, 73, .36); }
+.btn--light { background: #fff; color: var(--teal-800); box-shadow: 0 6px 16px rgba(0, 0, 0, .15); }
+.btn--light:hover { background: var(--cream); }
+.btn--light-coral { color: var(--coral-dark); }
 
 
  
