@@ -60,3 +60,18 @@
     target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
     history.replaceState(null, '', id);
   });
+
+
+  /* Gentle reveal */
+  const revealEls = $$('.reveal');
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
+    $$('.cards, .em-list, .news__grid, .stories__grid').forEach(group => {
+      $$('.reveal', group).forEach((el, i) => el.style.setProperty('--d', `${i * 0.1}s`));
+    });
+    revealEls.forEach(el => io.observe(el));
+  } else revealEls.forEach(el => el.classList.add('is-in'));
+
+  
