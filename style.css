@@ -8,3 +8,13 @@
   --ink-dark: #173139;
   --ink-soft: #4c6770;
   --white: #ffffff;
+
+  --glass-surface: rgba(255, 255, 255, 0.44);
+  --glass-edge: rgba(255, 255, 255, 0.78);
+  --shadow-card: 0 16px 36px rgba(16, 74, 94, 0.1);
+  --shadow-coral: 0 16px 34px rgba(242, 121, 102, 0.28);
+  --radius-xl: 26px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
