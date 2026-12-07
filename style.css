@@ -1,4 +1,4 @@
-* =========================================================
+/* =========================================================
    Together We Care — style.css
    Your Figma design: soft blush background · deep teal nav · warm coral cards
    Added: glass (login + picture cards), picture shadows, animated background
@@ -16,52 +16,27 @@
   --ink: #1f2f2e;
   --muted: #566665;
 
+-font-body: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Crimson Text", Georgia, serif;
+  --font-hand: "Playpen Sans", "Poppins", cursive;
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-  --glass-surface: rgba(255, 255, 255, 0.44);
-  --glass-edge: rgba(255, 255, 255, 0.78);
-  --shadow-card: 0 16px 36px rgba(16, 74, 94, 0.1);
-  --shadow-coral: 0 16px 34px rgba(242, 121, 102, 0.28);
-  --radius-xl: 26px;
-  --radius-lg: 20px;
-  --radius-md: 14px;
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
-}
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+  --ease: cubic-bezier(.22, .8, .24, 1);
+  --nav-h: 68px;
+  --gutter: clamp(20px, 5vw, 48px);
 }
 
-html {
-  scroll-behavior: smooth;
-}
 
-body {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  background-color: var(--bg-blush);
-  color: var(--ink-dark);
-  line-height: 1.6;
-  overflow-x: hidden;
-  position: relative;
-}
-h1, h2, h3, h4 {
-  font-family: 'Outfit', sans-serif;
-  color: var(--teal-main);
-  line-height: 1.2;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
