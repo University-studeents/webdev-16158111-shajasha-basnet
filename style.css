@@ -74,4 +74,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .btn--light-coral { color: var(--coral-dark); }
 
 
- 
+ icon-btn { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.3); color: #fff; transition: background .3s; }
+.icon-btn:hover { background: rgba(255,255,255,.24); }
+.icon-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Navigation ---------- */
+.nav { position: sticky; top: 0; z-index: 100; background: var(--teal-800); color: #fff; transition: box-shadow .3s; }
+.nav.is-scrolled { box-shadow: 0 6px 22px rgba(23, 56, 58, .3); }
+.nav__inner { width: min(1200px, 100% - var(--gutter) * 2); margin-inline: auto; height: var(--nav-h); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+
