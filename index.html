@@ -347,4 +347,40 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
 
-        
+     <svg class="modal__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 49s-15-9-15-20.500A8.500 8.500 0 0 1 32 23a8.500 8.500 0 0 1 15 5.500C47 40 32 49 32 49z"/></svg>
+        <h2 id="login-title">Welcome back</h2>
+        <p class="modal__sub" id="login-sub">Log in to hear about events and volunteer slots.</p>
+
+        <div class="seg" role="tablist" aria-label="Login or join">
+          <button type="button" role="tab" aria-selected="true" data-mode="login">Log in</button>
+          <button type="button" role="tab" aria-selected="false" data-mode="join">Join us</button>
+          <span class="seg__thumb" aria-hidden="true"></span>
+        </div>
+     
+         <form id="login-form" novalidate>
+          <label class="field field--glass field--join" hidden>
+            <span>Full name</span>
+            <input type="text" name="fullname" autocomplete="name" placeholder="Jane Smith">
+          </label>
+          <label class="field field--glass">
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required placeholder="you@example.com">
+          </label>
+          <label class="field field--glass">
+            <span>Password</span>
+            <div class="pw">
+              <input type="password" name="password" autocomplete="current-password" required minlength="6" placeholder="At least 6 characters">
+              <button type="button" class="pw__toggle" aria-label="Show password" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.500-6.500 10-6.500S22 12 22 12s-3.500 6.500-10 6.500S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+            </label>
+            
+            <button class="btn btn--coral btn--block" type="submit"><span id="login-submit-label">Log in</span></button>
+          <p class="form__status" id="login-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
