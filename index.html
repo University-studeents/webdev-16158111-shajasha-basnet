@@ -1,36 +1,51 @@
-<!DOCTYPE html>
+<<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HarmonyWorld — Peaceful Community &amp; Shared Living</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  
-<!-- Animated Blush, Teal & Nature Ambient Backdrop -->
-  <div class="world-backdrop" aria-hidden="true">
-    <div class="aura aura-blush"></div>
-    <div class="aura aura-teal"></div>
-    <div class="aura aura-nature"></div>
-    <svg class="world-orbit" viewBox="0 0 420 420" fill="none">
-      <circle cx="210" cy="210" r="190" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 7" />
-      <ellipse cx="210" cy="210" rx="115" ry="190" stroke="currentColor" stroke-width="1.1" />
-      <ellipse cx="210" cy="210" rx="48" ry="190" stroke="currentColor" stroke-width="1.1" />
-      <line x1="20" y1="210" x2="400" y2="210" stroke="currentColor" stroke-width="1" />
-    </svg>
-</div>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Together We Care | Restoring hope, empowering youth, valuing elders</title>
+  <meta name="description" content="Together We Care is a community supporting children and elderly people through mentorship, companionship and community drives.">
+  <meta name="theme-color" content="#254d49">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23254d49'/%3E%3Cpath d='M32 47s-14-8.400-14-19a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 10.600-14 19-14 19z' fill='%23dd7d71'/%3E%3C/svg%3E">
 
-<!-- Top Warning & Emergency Numbers Bar -->
-  <div class="emergency-strip" role="region" aria-label="Warning Notice and Emergency Contacts">
-    <div class="container emergency-flex">
-      <div class="warning-text">
-        <span class="warning-tag">⚠️ Notice</span>
-        <span>Stay safe &amp; connected: check weather and local updates before outdoor gatherings.</span>
-      </div>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Playpen+Sans:wght@300;500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Softly animated background -->
+  <div class="bg" aria-hidden="true"><span class="bg__orb bg__orb--1"></span><span class="bg__orb bg__orb--2"></span><span class="bg__orb bg__orb--3"></span></div>
+
+  <!-- Warning label -->
+  <div class="alert" role="region" aria-label="Emergency notice">
+    <div class="alert__inner">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.500 20h19z"/><path d="M12 10v4.500M12 17.300v.2"/></svg>
+      <p><strong>In an emergency, call 999 now.</strong> This website is not monitored and cannot send help.</p>
+      <a href="#emergency">Emergency numbers</a>
+    </div>
+  </div>
+>
+
+<!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="brand" href="#home" aria-label="Together We Care, home">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 49s-15-9-15-20.500A8.500 8.500 0 0 1 32 23a8.500 8.500 0 0 1 15 5.500C47 40 32 49 32 49z"/></svg>
+        <span>Together We Care</span>
+      </a>
+
+
+
+
+
+      
       <span>Stay safe &amp; connected: check weather and local updates before outdoor gatherings.</span>
       </div>
       <div class="emergency-actions">
@@ -55,4 +70,13 @@
         <span></span>
       </button>
 
-      
+  <nav class="nav-menu" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#calendar-events">Calendar &amp; Events</a>
+        <a href="#booking">Booking</a>
+        <a href="#news">Community News</a>
+        <a href="#stories">Success Stories</a>
+        <button type="button" class="nav-login-btn" id="jumpLoginBtn">Login</button>
+      </nav>
+    </div>
+  </header>
