@@ -46,4 +46,17 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && navLinks.classList.contains('is-open')) { setNav(false); navToggle.focus(); } });
   document.addEventListener('click', e => { if (navLinks.classList.contains('is-open') && !e.target.closest('.nav')) setNav(false); });
   window.matchMedia('(min-width: 1181px)').addEventListener('change', () => setNav(false));
-  
+
+  /* Smooth anchors (offset via scroll-margin-top) */
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    const id = a.getAttribute('href');
+    if (id === '#') { e.preventDefault(); return; }
+    const target = $(id);
+    if (!target) return;
+    e.preventDefault();
+    setNav(false);
+    target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    history.replaceState(null, '', id);
+  });
