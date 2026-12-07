@@ -6,28 +6,36 @@
 
 :root {
   --blush: #f5e8e9;
-  --teal-900: #17383a;
+
+:root {
+  --blush: #f5e8e9;
+  --cream: #faf4ec;
+  --sage: #e6eee4;
+  --sage-mid: #cfdfcd;
+  --green: #4f7c5f;
+  --green-dark: #3a6148;
+
+--teal-900: #17383a;
   --teal-800: #254d49;
   --teal-700: #325157;
-  --teal-500: #4a807a;
-  --coral: #c75b50;
+
+-coral: #b34a42;       /* 5:1 contrast with white text */
   --coral-light: #d9695d;
-  --coral-dark: #a8453e;
+  --coral-dark: #96382f;
+
   --ink: #1f2f2e;
   --muted: #566665;
 
--font-body: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+   --font-body: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-serif: "Crimson Text", Georgia, serif;
-  --font-hand: "Playpen Sans", "Poppins", cursive;
 
-  --ease: cubic-bezier(.22, .8, .24, 1);
+--ease: cubic-bezier(.22, .8, .24, 1);
   --nav-h: 68px;
   --gutter: clamp(20px, 5vw, 48px);
+
+--shadow-sm: 0 2px 6px rgba(37, 77, 73, .08), 0 8px 20px rgba(37, 77, 73, .08);
+  --shadow-md: 0 4px 10px rgba(37, 77, 73, .08), 0 18px 40px rgba(37, 77, 73, .12);
 }
-
-
-
-
 
 
 
