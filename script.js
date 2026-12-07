@@ -28,4 +28,22 @@
      { id: 'e9',  title: 'Tea & Memories Afternoon',    date: '2027-01-12', start: '14:00', end: '16:00', place: 'Garden Room',                    cat: 'seniors',   seats: 20, desc: 'Tea, cake and memory storytelling with our companions.' },
      { id: 'e10', title: 'Volunteer Welcome Evening',   date: '2027-01-21', start: '18:30', end: '20:00', place: 'Community Hall, Main Room',      cat: 'community', seats: 35, desc: 'New to volunteering? Meet the team and find your fit.' }
        ];
-       
+       const CATS = { youth: 'Youth', seniors: 'Seniors', community: 'Community' };
+
+  /* ---------------------------------------------------------
+     Nav
+     --------------------------------------------------------- */
+  const nav = $('.nav'), navLinks = $('#nav-links'), navToggle = $('#nav-toggle');
+  const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  function setNav(open) {
+    navLinks.classList.toggle('is-open', open);
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  navToggle.addEventListener('click', () => setNav(!navLinks.classList.contains('is-open')));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && navLinks.classList.contains('is-open')) { setNav(false); navToggle.focus(); } });
+  document.addEventListener('click', e => { if (navLinks.classList.contains('is-open') && !e.target.closest('.nav')) setNav(false); });
+  window.matchMedia('(min-width: 1181px)').addEventListener('change', () => setNav(false));
+  
