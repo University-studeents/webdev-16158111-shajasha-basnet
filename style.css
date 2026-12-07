@@ -1,14 +1,36 @@
-:root {
-  --bg-blush: #fdf0ef;
-  --bg-blush-deep: #fae2e0;
-  --teal-main: #104a5e;
-  --teal-dark: #0a3442;
-  --coral-main: #f27966;
-  --coral-dark: #df614e;
-  --ink-dark: #173139;
-  --ink-soft: #4c6770;
-  --white: #ffffff;
+* =========================================================
+   Together We Care — style.css
+   Your Figma design: soft blush background · deep teal nav · warm coral cards
+   Added: glass (login + picture cards), picture shadows, animated background
+   ========================================================= */
 
+:root {
+  --blush: #f5e8e9;
+  --teal-900: #17383a;
+  --teal-800: #254d49;
+  --teal-700: #325157;
+  --teal-500: #4a807a;
+  --coral: #c75b50;
+  --coral-light: #d9695d;
+  --coral-dark: #a8453e;
+  --ink: #1f2f2e;
+  --muted: #566665;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
   --glass-surface: rgba(255, 255, 255, 0.44);
   --glass-edge: rgba(255, 255, 255, 0.78);
   --shadow-card: 0 16px 36px rgba(16, 74, 94, 0.1);
@@ -24,4 +46,22 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-blush);
+  color: var(--ink-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+  position: relative;
+}
+h1, h2, h3, h4 {
+  font-family: 'Outfit', sans-serif;
+  color: var(--teal-main);
+  line-height: 1.2;
 }
