@@ -25,4 +25,7 @@
     { id: 'e6',  title: 'Tea & Memories Afternoon',    date: '2026-12-22', start: '14:00', end: '16:00', place: 'Garden Room',                    cat: 'seniors',   seats: 20, desc: 'Tea, cake and memory storytelling with our companions.' },
     { id: 'e7',  title: 'After-School Reading Club',   date: '2027-01-07', start: '15:30', end: '17:00', place: 'Community Hall, Reading Room',   cat: 'youth',     seats: 16, desc: 'Reading together, with friendly mentors for every age.' },
     { id: 'e8',  title: 'Community Meal Drive',     date: '2027-01-09', start: '11:00', end: '14:00', place: 'Community Hall, Kitchen',        cat: 'community', seats: 30, desc: 'Help prepare and deliver meals to neighbours in need.' },
-    
+     { id: 'e9',  title: 'Tea & Memories Afternoon',    date: '2027-01-12', start: '14:00', end: '16:00', place: 'Garden Room',                    cat: 'seniors',   seats: 20, desc: 'Tea, cake and memory storytelling with our companions.' },
+     { id: 'e10', title: 'Volunteer Welcome Evening',   date: '2027-01-21', start: '18:30', end: '20:00', place: 'Community Hall, Main Room',      cat: 'community', seats: 35, desc: 'New to volunteering? Meet the team and find your fit.' }
+       ];
+       
