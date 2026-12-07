@@ -1,274 +1,321 @@
 <<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Together We Care | Restoring hope, empowering youth, valuing elders</title>
-  <meta name="description" content="Together We Care is a community supporting children and elderly people through mentorship, companionship and community drives.">
-  <meta name="theme-color" content="#254d49">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23254d49'/%3E%3Cpath d='M32 47s-14-8.400-14-19a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 10.600-14 19-14 19z' fill='%23dd7d71'/%3E%3C/svg%3E">
+  <html lang="en">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Playpen+Sans:wght@300;500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Together We Care | Restoring hope, empowering youth, valuing elders</title>
+    <meta name="description"
+      content="Together We Care is a community supporting children and elderly people through mentorship, companionship and community drives.">
+    <meta name="theme-color" content="#254d49">
+    <link rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23254d49'/%3E%3Cpath d='M32 47s-14-8.400-14-19a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 10.600-14 19-14 19z' fill='%23dd7d71'/%3E%3C/svg%3E">
 
-  <script>document.documentElement.classList.add('js');</script>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Playpen+Sans:wght@300;500&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet">
 
-<<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
 
-  <!-- Softly animated background -->
-  <div class="bg" aria-hidden="true"><span class="bg__orb bg__orb--1"></span><span class="bg__orb bg__orb--2"></span><span class="bg__orb bg__orb--3"></span></div>
+  <<body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Warning label -->
-  <div class="alert" role="region" aria-label="Emergency notice">
-    <div class="alert__inner">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.500 20h19z"/><path d="M12 10v4.500M12 17.300v.2"/></svg>
-      <p><strong>In an emergency, call 999 now.</strong> This website is not monitored and cannot send help.</p>
-      <a href="#emergency">Emergency numbers</a>
-    </div>
-  </div>
->
+    <!-- Softly animated background -->
+    <div class="bg" aria-hidden="true"><span class="bg__orb bg__orb--1"></span><span
+        class="bg__orb bg__orb--2"></span><span class="bg__orb bg__orb--3"></span></div>
 
-<!-- ============ NAVIGATION ============ -->
-  <header class="nav" id="top">
-    <div class="nav__inner">
-      <a class="brand" href="#home" aria-label="Together We Care, home">
-        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 49s-15-9-15-20.500A8.500 8.500 0 0 1 32 23a8.500 8.500 0 0 1 15 5.500C47 40 32 49 32 49z"/></svg>
-        <span>Together We Care</span>
-      </a>
-
-<nav class="nav__links" id="nav-links" aria-label="Primary">
-        <a href="#home" data-link="home">About us</a>
-        <a href="#community" data-link="community">Our Community</a>
-        <a href="#programs" data-link="programs">Volunteer</a>
-        <a href="#events" data-link="events">Events</a>
-        <a href="#news" data-link="news">News</a>
-        <a href="#stories" data-link="stories">Stories</a>
-        <a href="#contact" data-link="contact">Contact</a>
-        <a class="btn btn--coral btn--sm nav__donate-mobile" href="#programs">Donate Now</a>
-      </nav>
-
-<div class="nav__actions">
-        <a class="btn btn--coral btn--sm nav__donate" href="#programs">Donate Now</a>
-        <button class="icon-btn" type="button" id="login-open" aria-haspopup="dialog" aria-label="Log in">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7"/></svg>
-        </button>
-        <button class="icon-btn nav__toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-          <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
-        </button>
+    <!-- Warning label -->
+    <div class="alert" role="region" aria-label="Emergency notice">
+      <div class="alert__inner">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3 2.500 20h19z" />
+          <path d="M12 10v4.500M12 17.300v.2" />
+        </svg>
+        <p><strong>In an emergency, call 999 now.</strong> This website is not monitored and cannot send help.</p>
+        <a href="#emergency">Emergency numbers</a>
       </div>
     </div>
-  </header>
+    >
 
-<main id="main">
-
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="home">
-      <div class="container hero__grid">
-        <div class="hero__copy">
-          <h1 class="hero__title">
-            Restoring Hope,
-            <span>Empowering youth,</span>
-            Make elderly life valued.
-          </h1>
-<p class="hero__tag">Together · Loved · Valued · Remember</p>
-          <p class="hero__lead">
-            <strong>Together, we make a difference.</strong>
-            Every small act of kindness can create a brighter future. Join our community and help us support children and elderly people.
-          </p>
-          <div class="hero__cta">
-            <a class="btn btn--coral" href="#programs">Support Our Mission</a>
-            <a class="btn btn--teal" href="#programs">Explore Our Work</a>
-          </div>
-        </div>
-
-<div class="hero__visual">
-          <figure class="hero__photo">
-            <img src="images/youth.jpg" width="727" height="503" alt="A young child peeking through a toy camera in a bright play room" fetchpriority="high">
-          </figure>
-          <div class="badge glass">
-            <strong>33+</strong>
-            <span>Youth served</span>
-          </div>
-          <div class="promise glass">
-            <span class="promise__label">Our promise</span>
-            <p>Children deserve a path to a bright future, and the aged need light, care, and to be valued.</p>
-          </div>
-        </div>
-      </div>
-     <a class="scroll-cue" href="#community" aria-label="Scroll to our community"><span></span></a>
-    </section>
-
-    <!-- ============ COMMUNITY BANNER ============ -->
-    <section class="banner section" id="community" data-tone="cream">
-      <div class="container">
-        <div class="banner__frame" data-banner>
-          <img src="images/community.jpg" width="1023" height="351" alt="Children and elderly neighbours standing together in festive jumpers among frosted trees" loading="lazy">
-          <span class="banner__shine" aria-hidden="true"></span>
-        </div>
-                <ul class="chips glass reveal" aria-label="What we stand for">
-          <li>Together</li><li>Loved</li><li>Valued</li><li>Remember</li>
-        </ul>
-        <p class="banner__caption reveal">Neighbours of every age, standing side by side.</p>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT / VALUES ============ -->
-    <section class="about section" id="about" data-tone="cream">
-      <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow">About us</p>
-          <h2>A community that<br>remembers to care.</h2>
-          <p class="section__sub">We bring generations together, so children are encouraged and elders are celebrated, every single week.</p>
-        </header>
-            
-        <ul class="values">
-          <li class="value reveal tilt" style="--d:.05s">
-            <span class="value__no">01</span>
-            <h3>Together</h3>
-            <p>Neighbours, volunteers and families working side by side.</p>
-          </li>
-          <li class="value reveal tilt" style="--d:.15s">
-            <span class="value__no">02</span>
-            <h3>Loved</h3>
-            <p>Every child and every elder knows they truly matter.</p>
-          </li>
-          <li class="value reveal tilt" style="--d:.25s">
-            <span class="value__no">03</span>
-            <h3>Valued</h3>
-            <p>Experience and potential are both honoured here.</p>
-          </li>
-          <li class="value reveal tilt" style="--d:.35s">
-            <span class="value__no">04</span>
-            <h3>Remember</h3>
-            <p>Stories kept alive and passed between generations.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ PROGRAMMES ============ -->
-    <section class="programs section" id="programs" data-tone="rose">
-      <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow">Explore our work</p>
-          <h2>Three ways we show up.</h2>
-        </header>
-      <ul class="cards">
-          <li class="card reveal tilt" style="--d:.05s">
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 5.500C6.500 4.500 9.500 4.500 12 6c2.500-1.500 5.500-1.500 8-.5V19c-2.500-1-5.500-1-8 .5-2.500-1.500-5.500-1.500-8-.5z"/><path d="M12 6v13.500"/></svg>
-            </span>
-            <h3>Youth Mentorship</h3>
-            <p>After-school reading &amp; life guidance</p>
-            <a class="card__link" href="#contact">Learn more <span aria-hidden="true">→</span></a>
-          </li>       
-
-          <li class="card card--alt reveal tilt" style="--d:.18s">
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 20s-7.500-4.500-7.500-10.200A4.300 4.300 0 0 1 12 7.200a4.300 4.300 0 0 1 7.500 2.600C19.500 15.500 12 20 12 20z"/></svg>
-            </span>
-            <h3>Senior Companionship</h3>
-            <p>Weekly visits &amp; memory storytelling</p>
-            <a class="card__link" href="#contact">Learn more <span aria-hidden="true">→</span></a>
-          </li>
-          
-          <li class="card card--alt reveal tilt" style="--d:.18s">
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 20s-7.500-4.500-7.500-10.200A4.300 4.300 0 0 1 12 7.200a4.300 4.300 0 0 1 7.500 2.600C19.500 15.500 12 20 12 20z"/></svg>
-            </span>
-            <h3>Senior Companionship</h3>
-            <p>Weekly visits &amp; memory storytelling</p>
-            <a class="card__link" href="#contact">Learn more <span aria-hidden="true">→</span></a>
-          </li>
-
-          <li class="card reveal tilt" style="--d:.31s">
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 8h16v4H4zM6 12v8h12v-8M12 8v12"/><path d="M12 8c-1.500-3-5-3.500-5-1.500S10 8 12 8zm0 0c1.500-3 5-3.500 5-1.500S14 8 12 8z"/></svg>
-            </span>
-            <h3>Community Drives</h3>
-            <p>Meals, books &amp; essential care kits</p>
-            <a class="card__link" href="#contact">Learn more <span aria-hidden="true">→</span></a>
-          </li>
-        </ul>
-      </div>
-    </section>
-  
-  <!-- ============ VOLUNTEER / DONATE ============ -->
-    <section class="volunteer section" id="volunteer" data-tone="blush">
-      <div class="container">
-        <header class="section__head reveal">
-          <p class="eyebrow">Volunteer &amp; events</p>
-          <h2>There is a place for you here.</h2>
-          <p class="section__sub">Event dates are shared with our community first. Log in or get in touch to hear about the next one.</p>
-        </header>
-
-        
-        <div class="duo">
-          <article class="panel panel--teal reveal tilt" style="--d:.05s">
-            <p class="eyebrow eyebrow--light">Give your time</p>
-            <h3>Volunteer with us</h3>
-            <ul class="ticks">
-              <li>Read with a child after school</li>
-              <li>Join a weekly companionship visit</li>
-              <li>Help pack meals and care kits</li>
-            </ul>
-            <button class="btn btn--glass" type="button" data-open-login>Sign up to volunteer</button>
-          </article>
-
-          <article class="panel panel--coral reveal tilt" style="--d:.2s">
-            <p class="eyebrow eyebrow--light">Give a gift</p>
-            <h3>Fuel the mission</h3>
-            <p class="panel__text">Every contribution helps fund meals, books and essential care kits for the people who need them most.</p>
-            <a class="btn btn--cream" href="#contact">Donate Now</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="contact section" id="contact" data-tone="cream">
-      <div class="container contact__grid">
-        <header class="section__head section__head--left reveal">
-          <p class="eyebrow">Contact us</p>
-          <h2>Say hello.<br>We would love to hear from you.</h2>
-          <p class="section__sub">Questions, ideas or a story to share? Send us a note and a member of our team will reply.</p>
-        </header>
-
-        <form class="form glass reveal" id="contact-form" novalidate style="--d:.15s">
-          <label class="field">
-            <span>Your name</span>
-            <input type="text" name="name" autocomplete="name" required placeholder="Jane Smith">
-          </label>
-          <label class="field">
-            <span>Email</span>
-            <input type="email" name="email" autocomplete="email" required placeholder="you@example.com">
-          </label>
-
-          <label class="field">
-            <span>Message</span>
-            <textarea name="message" rows="4" required placeholder="How would you like to help?"></textarea>
-          </label>
-          <button class="btn btn--coral" type="submit">Send message</button>
-          <p class="form__status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-  </main>
-
- -- ============ FOOTER ============ -->
-  <footer class="footer" data-tone="blush">
-    <div class="container footer__grid">
-      <div class="footer__brand">
-        <a class="brand" href="#home">
-          <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 49s-15-9-15-20.500A8.500 8.500 0 0 1 32 23a8.500 8.500 0 0 1 15 5.500C47 40 32 49 32 49z"/></svg>
+    <!-- ============ NAVIGATION ============ -->
+    <header class="nav" id="top">
+      <div class="nav__inner">
+        <a class="brand" href="#home" aria-label="Together We Care, home">
+          <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 49s-15-9-15-20.500A8.500 8.500 0 0 1 32 23a8.500 8.500 0 0 1 15 5.500C47 40 32 49 32 49z" />
+          </svg>
           <span>Together We Care</span>
         </a>
-        <p>Restoring hope, empowering youth, making elderly life valued.</p>
-      </div>
 
-      
+        <nav class="nav__links" id="nav-links" aria-label="Primary">
+          <a href="#home" data-link="home">About us</a>
+          <a href="#community" data-link="community">Our Community</a>
+          <a href="#programs" data-link="programs">Volunteer</a>
+          <a href="#events" data-link="events">Events</a>
+          <a href="#news" data-link="news">News</a>
+          <a href="#stories" data-link="stories">Stories</a>
+          <a href="#contact" data-link="contact">Contact</a>
+          <a class="btn btn--coral btn--sm nav__donate-mobile" href="#programs">Donate Now</a>
+        </nav>
+
+        <div class="nav__actions">
+          <a class="btn btn--coral btn--sm nav__donate" href="#programs">Donate Now</a>
+          <button class="icon-btn" type="button" id="login-open" aria-haspopup="dialog" aria-label="Log in">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7" />
+            </svg>
+          </button>
+          <button class="icon-btn nav__toggle" type="button" id="nav-toggle" aria-expanded="false"
+            aria-controls="nav-links" aria-label="Open menu">
+            <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="home">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <h1 class="hero__title">
+              Restoring Hope,
+              <span>Empowering youth,</span>
+              Make elderly life valued.
+            </h1>
+            <p class="hero__tag">Together · Loved · Valued · Remember</p>
+            <p class="hero__lead">
+              <strong>Together, we make a difference.</strong>
+              Every small act of kindness can create a brighter future. Join our community and help us support children
+              and elderly people.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--coral" href="#programs">Support Our Mission</a>
+              <a class="btn btn--teal" href="#programs">Explore Our Work</a>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <figure class="hero__photo">
+              <img src="images/youth.jpg" width="727" height="503"
+                alt="A young child peeking through a toy camera in a bright play room" fetchpriority="high">
+            </figure>
+            <div class="badge glass">
+              <strong>33+</strong>
+              <span>Youth served</span>
+            </div>
+            <div class="promise glass">
+              <span class="promise__label">Our promise</span>
+              <p>Children deserve a path to a bright future, and the aged need light, care, and to be valued.</p>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#community" aria-label="Scroll to our community"><span></span></a>
+      </section>
+
+      <!-- ============ COMMUNITY BANNER ============ -->
+      <section class="banner section" id="community" data-tone="cream">
+        <div class="container">
+          <div class="banner__frame" data-banner>
+            <img src="images/community.jpg" width="1023" height="351"
+              alt="Children and elderly neighbours standing together in festive jumpers among frosted trees"
+              loading="lazy">
+            <span class="banner__shine" aria-hidden="true"></span>
+          </div>
+          <ul class="chips glass reveal" aria-label="What we stand for">
+            <li>Together</li>
+            <li>Loved</li>
+            <li>Valued</li>
+            <li>Remember</li>
+          </ul>
+          <p class="banner__caption reveal">Neighbours of every age, standing side by side.</p>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT / VALUES ============ -->
+      <section class="about section" id="about" data-tone="cream">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">About us</p>
+            <h2>A community that<br>remembers to care.</h2>
+            <p class="section__sub">We bring generations together, so children are encouraged and elders are celebrated,
+              every single week.</p>
+          </header>
+
+          <ul class="values">
+            <li class="value reveal tilt" style="--d:.05s">
+              <span class="value__no">01</span>
+              <h3>Together</h3>
+              <p>Neighbours, volunteers and families working side by side.</p>
+            </li>
+            <li class="value reveal tilt" style="--d:.15s">
+              <span class="value__no">02</span>
+              <h3>Loved</h3>
+              <p>Every child and every elder knows they truly matter.</p>
+            </li>
+            <li class="value reveal tilt" style="--d:.25s">
+              <span class="value__no">03</span>
+              <h3>Valued</h3>
+              <p>Experience and potential are both honoured here.</p>
+            </li>
+            <li class="value reveal tilt" style="--d:.35s">
+              <span class="value__no">04</span>
+              <h3>Remember</h3>
+              <p>Stories kept alive and passed between generations.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ PROGRAMMES ============ -->
+      <section class="programs section" id="programs" data-tone="rose">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">Explore our work</p>
+            <h2>Three ways we show up.</h2>
+          </header>
+          <ul class="cards">
+            <li class="card reveal tilt" style="--d:.05s">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 5.500C6.500 4.500 9.500 4.500 12 6c2.500-1.500 5.500-1.500 8-.5V19c-2.500-1-5.500-1-8 .5-2.500-1.500-5.500-1.500-8-.5z" />
+                  <path d="M12 6v13.500" />
+                </svg>
+              </span>
+              <h3>Youth Mentorship</h3>
+              <p>After-school reading &amp; life guidance</p>
+              <a class="card__link" href="#contact">Learn more <span aria-hidden="true">→</span></a>
+            </li>
+
+            <li class="card card--alt reveal tilt" style="--d:.18s">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 20s-7.500-4.500-7.500-10.200A4.300 4.300 0 0 1 12 7.200a4.300 4.300 0 0 1 7.500 2.600C19.500 15.500 12 20 12 20z" />
+                </svg>
+              </span>
+              <h3>Senior Companionship</h3>
+              <p>Weekly visits &amp; memory storytelling</p>
+              <a class="card__link" href="#contact">Learn more <span aria-hidden="true">→</span></a>
+            </li>
+
+            <li class="card card--alt reveal tilt" style="--d:.18s">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 20s-7.500-4.500-7.500-10.200A4.300 4.300 0 0 1 12 7.200a4.300 4.300 0 0 1 7.500 2.600C19.500 15.500 12 20 12 20z" />
+                </svg>
+              </span>
+              <h3>Senior Companionship</h3>
+              <p>Weekly visits &amp; memory storytelling</p>
+              <a class="card__link" href="#contact">Learn more <span aria-hidden="true">→</span></a>
+            </li>
+
+            <li class="card reveal tilt" style="--d:.31s">
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 8h16v4H4zM6 12v8h12v-8M12 8v12" />
+                  <path d="M12 8c-1.500-3-5-3.500-5-1.500S10 8 12 8zm0 0c1.500-3 5-3.500 5-1.500S14 8 12 8z" />
+                </svg>
+              </span>
+              <h3>Community Drives</h3>
+              <p>Meals, books &amp; essential care kits</p>
+              <a class="card__link" href="#contact">Learn more <span aria-hidden="true">→</span></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ VOLUNTEER / DONATE ============ -->
+      <section class="volunteer section" id="volunteer" data-tone="blush">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">Volunteer &amp; events</p>
+            <h2>There is a place for you here.</h2>
+            <p class="section__sub">Event dates are shared with our community first. Log in or get in touch to hear
+              about the next one.</p>
+          </header>
+
+
+          <div class="duo">
+            <article class="panel panel--teal reveal tilt" style="--d:.05s">
+              <p class="eyebrow eyebrow--light">Give your time</p>
+              <h3>Volunteer with us</h3>
+              <ul class="ticks">
+                <li>Read with a child after school</li>
+                <li>Join a weekly companionship visit</li>
+                <li>Help pack meals and care kits</li>
+              </ul>
+              <button class="btn btn--glass" type="button" data-open-login>Sign up to volunteer</button>
+            </article>
+
+            <article class="panel panel--coral reveal tilt" style="--d:.2s">
+              <p class="eyebrow eyebrow--light">Give a gift</p>
+              <h3>Fuel the mission</h3>
+              <p class="panel__text">Every contribution helps fund meals, books and essential care kits for the people
+                who need them most.</p>
+              <a class="btn btn--cream" href="#contact">Donate Now</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="contact section" id="contact" data-tone="cream">
+        <div class="container contact__grid">
+          <header class="section__head section__head--left reveal">
+            <p class="eyebrow">Contact us</p>
+            <h2>Say hello.<br>We would love to hear from you.</h2>
+            <p class="section__sub">Questions, ideas or a story to share? Send us a note and a member of our team will
+              reply.</p>
+          </header>
+
+          <form class="form glass reveal" id="contact-form" novalidate style="--d:.15s">
+            <label class="field">
+              <span>Your name</span>
+              <input type="text" name="name" autocomplete="name" required placeholder="Jane Smith">
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required placeholder="you@example.com">
+            </label>
+
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" rows="4" required placeholder="How would you like to help?"></textarea>
+            </label>
+            <button class="btn btn--coral" type="submit">Send message</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    -- ============ FOOTER ============ -->
+    <footer class="footer" data-tone="blush">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="#home">
+            <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 49s-15-9-15-20.500A8.500 8.500 0 0 1 32 23a8.500 8.500 0 0 1 15 5.500C47 40 32 49 32 49z" />
+            </svg>
+            <span>Together We Care</span>
+          </a>
+          <p>Restoring hope, empowering youth, making elderly life valued.</p>
+        </div>
+
+        <nav class="footer__links" aria-label="Footer">
+          <a href="#about">About Us</a>
+          <a href="#community">Our Community</a>
+          <a href="#volunteer">Events</a>
+          <a href="#volunteer">Volunteer</a>
+          <a href="#contact">Contact Us</a>
+        </nav>
