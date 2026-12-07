@@ -43,6 +43,23 @@ h1, h2, h3, p { margin: 0; }
 button { font: inherit; color: inherit; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--teal-800); outline-offset: 3px; border-radius: 8px; }
 
+.nav :focus-visible, .footer :focus-visible { outline-color: #fff; }
+
+.container { width: min(1140px, 100% - var(--gutter) * 2); margin-inline: auto; }
+.section { padding-block: clamp(60px, 8vw, 104px); scroll-margin-top: var(--nav-h); }
+.section--cream { background: var(--cream); }
+.section--blush { background: var(--blush); }
+.section--sage  { background: var(--sage); }
+.skip-link { position: fixed; left: 12px; top: -60px; z-index: 200; background: var(--teal-800); color: #fff; padding: 10px 16px; border-radius: 10px; transition: top .25s; }
+.skip-link:focus { top: 12px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  padding: 14px 28px; border: 0; border-radius: 999px; line-height: 1.2; white-space: nowrap;
+  font-weight: 600; font-size: .96rem; color: #fff;
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease), background-color .3s;
+}
 
 
 
