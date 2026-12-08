@@ -16,4 +16,47 @@
       <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">  
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">   <!-- Website Colours and Fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        blush: '#F6ECEB',
+                        blushLight: '#FBF6F5',
+                        creamCard: '#FAF3EA',
+                        navyDeep: '#1B365D',
+                        navyCard: '#234473',
+                        forestGreen: '#285430',
+                        forestDeep: '#234D20',
+                        sageText: '#4B7F6B',
+                        terracotta: '#C45344',
+                        terracottaHover: '#B04335',
+                        oliveSub: '#6B7028'
+                    },
+                                          sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Lora', 'Georgia', 'serif']
+                    },
+                    boxShadow: {
+                        soft: '0 12px 32px -6px rgba(27,54,93,0.08)',
+                        float: '0 16px 36px -8px rgba(0,0,0,0.12)'
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="bg-blush text-gray-800 antialiased">
+  <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header id="main-navbar" class="sticky top-0 z-40 bg-blushLight/95 backdrop-blur-md border-b border-[#EADBD9]">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between">
