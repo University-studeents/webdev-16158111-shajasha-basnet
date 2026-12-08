@@ -60,3 +60,45 @@
     <header id="main-navbar" class="sticky top-0 z-40 bg-blushLight/95 backdrop-blur-md border-b border-[#EADBD9]">
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between">
+   <!-- Logo -->
+            <a href="#home" class="flex items-center gap-1.5">
+                <span class="font-display font-extrabold text-xl sm:text-2xl text-gray-900">
+                    Community Wellbeing Hub
+                </span>
+                <span class="text-2xl text-terracotta">♡</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-700">
+
+                <a href="#home" data-nav="home" class="nav-item nav-link-active hover:text-terracotta">Home</a>
+
+                <a href="#about" data-nav="about" class="nav-item hover:text-terracotta">About Us</a>
+
+                <a href="#community" data-nav="community" class="nav-item hover:text-terracotta">Our Community</a>
+
+                <a href="#events" data-nav="events" class="nav-item hover:text-terracotta">Events</a>
+
+                <a href="#volunteer" data-nav="volunteer" class="nav-item hover:text-terracotta">Volunteer</a>
+
+                <a href="#contact" data-nav="contact" class="nav-item hover:text-terracotta">Contact Us</a>
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-3">
+
+                <button onclick="openSearchModal()" aria-label="Search" class="hidden sm:flex w-10 h-10 rounded-full items-center justify-center hover:bg-[#EFE2E0]">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+        <button onclick="openDonateModal()" class="bg-forestGreen hover:bg-forestDeep text-white font-semibold text-sm px-5 py-2.5 rounded-full">
+                    Donate Now ❤
+                </button>
+
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-blushLight border-b px-6 py-4 space-y-3">          
