@@ -33,6 +33,44 @@ img {
     border-radius: 9999px;
 }
 
+.photo-frame {
+    position: relative;
+    box-shadow: 0 14px 32px -12px rgba(27, 54, 93, 0.32);
+    transition: box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+.photo-frame img {
+    display: block;
+    transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.glass-shine {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.glass-shine::before {
+    content: '';
+    position: absolute;
+    z-index: 0;
+    top: -35%;
+    bottom: -35%;
+    left: -60%;
+    width: 42%;
+    pointer-events: none;
+    background: linear-gradient(
+        105deg,
+        transparent 15%,
+        rgba(255, 255, 255, 0.1) 35%,
+        rgba(255, 255, 255, 0.62) 50%,
+        rgba(255, 255, 255, 0.12) 65%,
+        transparent 85%
+    );
+    transform: translateX(0) skewX(-18deg);
+    transition: transform 0.85s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
 
 
 
