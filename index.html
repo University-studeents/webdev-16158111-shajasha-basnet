@@ -596,4 +596,101 @@ z <!-- Card 3 -->
 
                 </div>
 
- 
+    <div class="space-y-6">
+
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navyDeep leading-tight">
+
+                        Together We Make
+
+                        <span class="italic text-terracotta">
+                            a Difference
+                        </span>
+
+                    </h2>
+
+                    <p class="text-gray-700 leading-relaxed font-medium">
+                        Every small act of kindness can create a brighter future. Join our community and help us support children and elderly people.
+                    </p>
+
+
+                    <ul class="space-y-4 text-sm font-semibold text-forestGreen">
+
+                        <li class="flex gap-3">
+                            <span>✓</span>
+                            Support elderly people with care and companionship.
+                        </li>
+
+                        <li class="flex gap-3">
+                            <span>✓</span>
+                            Help children access education.
+                        </li>
+
+                        <li class="flex gap-3">
+                            <span>✓</span>
+                            Provide food, clothing and essential supplies.
+                        </li>
+
+                        <li class="flex gap-3">
+                            <span>✓</span>
+                            Organise community activities.
+                        </li>
+
+                        <li class="flex gap-3">
+                            <span>✓</span>
+                            Promote kindness, equality and inclusion.
+                        </li>
+
+                    </ul>
+
+
+                    <button onclick="openDonateModal()" class="bg-terracotta hover:bg-terracottaHover text-white font-semibold px-7 py-3.5 rounded-xl">
+                        Support Our Mission ❤
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="mt-16 pt-12 border-t border-[#EADBD9]">
+                <div class="flex justify-center mb-8">
+                    <div class="inline-flex rounded-full bg-white border border-[#EADBD9] p-1 shadow-soft" role="tablist" aria-label="Events and stories">
+                        <button id="events-calendar-tab" type="button" role="tab" aria-selected="true"
+                            class="events-tab px-5 sm:px-7 py-2.5 rounded-full bg-navyDeep text-white text-sm font-bold">
+                            Event Calendar
+                        </button>
+                        <button id="success-stories-tab" type="button" role="tab" aria-selected="false"
+                            class="events-tab px-5 sm:px-7 py-2.5 rounded-full text-gray-600 text-sm font-bold">
+                            Success Stories
+                        </button>
+                    </div>
+                </div>
+
+                <div id="events-calendar-pane" role="tabpanel">
+                    <div class="max-w-4xl mx-auto bg-white rounded-[24px] shadow-soft p-4 sm:p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <button id="calendar-prev" type="button" aria-label="Previous month"
+                                class="w-9 h-9 rounded-full border border-[#EADBD9] text-navyDeep hover:bg-blush flex items-center justify-center">
+                                <i class="fa-solid fa-chevron-left text-xs"></i>
+                            </button>
+
+                            <h2 id="calendar-title" class="font-display font-bold text-lg sm:text-xl text-navyDeep text-center"></h2>
+
+                            <button id="calendar-next" type="button" aria-label="Next month"
+                                class="w-9 h-9 rounded-full border border-[#EADBD9] text-navyDeep hover:bg-blush flex items-center justify-center">
+                                <i class="fa-solid fa-chevron-right text-xs"></i>
+                            </button>
+                        </div>
+
+                        <div class="grid grid-cols-7 gap-1 sm:gap-2 text-center">
+                            <div class="text-[9px] sm:text-xs font-bold text-gray-500 py-1.5">MON</div>
+                            <div class="text-[9px] sm:text-xs font-bold text-gray-500 py-1.5">TUE</div>
+                            <div class="text-[9px] sm:text-xs font-bold text-gray-500 py-1.5">WED</div>
+                            <div class="text-[9px] sm:text-xs font-bold text-gray-500 py-1.5">THU</div>
+                            <div class="text-[9px] sm:text-xs font-bold text-gray-500 py-1.5">FRI</div>
+                            <div class="text-[9px] sm:text-xs font-bold text-gray-500 py-1.5">SAT</div>
+                            <div class="text-[9px] sm:text-xs font-bold text-gray-500 py-1.5">SUN</div>
+                        </div>
+
+                        <div id="event-calendar" class="grid grid-cols-7 gap-1 sm:gap-2"></div>
+                    </div>
+                </div>
